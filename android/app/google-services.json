@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746987791941",
+    "project_id": "collabnest-6d4ae",
+    "storage_bucket": "collabnest-6d4ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746987791941:android:30ffe4717789767a55652c",
+        "android_client_info": {
+          "package_name": "com.example.rafin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzQWBDMpdvDeZsh4OKYkxNc2YGJ0WdTMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
