@@ -1,6 +1,6 @@
-# rafin
+# Afnan Rafin
 
-A new Flutter project.
+A new Flutter project by me. It's all handwritten and it was for my lab project so I built social media app for students
 
 ## Getting Started
 
