@@ -17,7 +17,7 @@ A student-centric social media platform designed to bridge the communication gap
 
 ---
 
-## 📖 About the Project
+##  About the Project
 
 **Collabnest** is an educational social networking application built with Flutter and Firebase that aims to bring students and teachers together in a shared digital community.
 
@@ -25,7 +25,7 @@ The idea behind Collabnest is to make academic communication more accessible, in
 
 Originally developed as an academic lab project, Collabnest explores how social media can be used to create a more connected learning environment.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Bridge the communication gap between students and teachers.
 - Encourage collaborative learning and knowledge sharing.
@@ -33,37 +33,37 @@ Originally developed as an academic lab project, Collabnest explores how social 
 - Make educational resources and announcements easily accessible.
 - Help students showcase their skills, projects, and achievements.
 
-## ✨ Features
+##  Features
 
-### 🔐 Authentication
+###  Authentication
 - Email and password registration.
 - User login using Firebase Authentication.
 - Form validation and authentication error handling.
 
-### 🏠 Social Feed
+###  Social Feed
 - Social media-inspired home feed.
 - Sample posts with images and captions.
 - User avatars and post timestamps.
 
-### 👤 Student Profile
+###  Student Profile
 - Personal and academic information display.
 - Profile picture selection from the device gallery.
 - Dedicated profile interface.
 
-### 📰 Academic News
+###  Academic News
 - Dedicated section for academic news and announcements.
 - Interface prepared for future news integration.
 
-### 📚 Tutorials
+###  Tutorials
 - Dedicated section for educational tutorials and guides.
 - Foundation for a centralized learning resource library.
 
-### 📱 User Interface
+###  User Interface
 - Material Design components.
 - Bottom navigation for easy access.
 - Organized layouts and intuitive navigation.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -76,7 +76,7 @@ Originally developed as an academic lab project, Collabnest explores how social 
 | Image Picker | Image selection from device gallery |
 | Material Design | User interface components |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Collabnest/
@@ -95,7 +95,7 @@ Collabnest/
 └── README.md
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -141,29 +141,29 @@ To use your own Firebase backend:
 flutter run
 ```
 
-## 🗺️ Development Roadmap
+##  Development Roadmap
 
 | Feature | Status |
 |---|---|
-| User Registration | ✅ Implemented |
-| User Login | ✅ Implemented |
-| Bottom Navigation | ✅ Implemented |
-| Social Feed with Sample Posts | ✅ Implemented |
-| Profile Interface | ✅ Implemented |
-| Profile Image Selection | ✅ Implemented |
-| Academic News | 🚧 UI Prototype |
-| Educational Tutorials | 🚧 UI Prototype |
-| Student and Teacher Accounts | 📋 Planned |
-| Direct Student–Teacher Messaging | 📋 Planned |
-| Real-Time Social Feed | 📋 Planned |
-| Post Creation and Sharing | 📋 Planned |
-| Likes and Comments | 📋 Planned |
+| User Registration |  Implemented |
+| User Login |  Implemented |
+| Bottom Navigation |  Implemented |
+| Social Feed with Sample Posts |  Implemented |
+| Profile Interface |  Implemented |
+| Profile Image Selection |  Implemented |
+| Academic News |  UI Prototype |
+| Educational Tutorials |  UI Prototype |
+| Student and Teacher Accounts |  Planned |
+| Direct Student–Teacher Messaging |  Planned |
+| Real-Time Social Feed |  Planned |
+| Post Creation and Sharing |  Planned |
+| Likes and Comments |  Planned |
 | Study Groups | 📋 Planned |
-| Assignment and Resource Sharing | 📋 Planned |
-| Push Notifications | 📋 Planned |
-| Dark Mode | 📋 Planned |
+| Assignment and Resource Sharing |  Planned |
+| Push Notifications |  Planned |
+| Dark Mode |  Planned |
 
-## 💡 Future Vision
+##  Future Vision
 
 The long-term vision for Collabnest is to create a complete educational social network where:
 
@@ -173,7 +173,7 @@ The long-term vision for Collabnest is to create a complete educational social n
 
 Collabnest aims to make learning a more social and collaborative experience, both inside and outside the classroom.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, suggestions, and feedback are welcome!
 
@@ -198,7 +198,7 @@ Contributions, suggestions, and feedback are welcome!
 
 5. Open a pull request.
 
-## 👨‍💻 Author
+##  Author
 
 **Afnan Rafin**
 
@@ -210,7 +210,7 @@ Developed as an academic lab project using Flutter and Firebase.
 
 <div align="center">
 
-### ⭐ Support the Project
+###  Support the Project
 
 If you find Collabnest interesting, consider giving the repository a star!
 
